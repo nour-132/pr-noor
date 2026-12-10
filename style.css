@@ -1,0 +1,19 @@
+.contianer{
+    background-color: rgb(178, 174, 174);
+    margin: 10px;
+    padding: 15px;
+}
+span{
+    border-radius: 5px;
+}
+button{
+    margin: 10px;
+    padding: 10px;
+}
+h5{
+    margin: 10px;
+    padding: 10px;
+}
+ *{
+justify-content-center
+}
